@@ -1,0 +1,41 @@
+# Compiled elisp
+*.elc
+
+# Packaging
+elpa/
+
+# Native compilation cache
+eln-cache/
+
+# Backup files
+*~
+\#*\#
+.\#*
+backups/
+
+# Auto-save files
+auto-save-list/
+
+# State files
+places
+recentf
+history
+projects
+tramp
+transient/
+bookmarks
+
+# Custom file (auto-generated)
+custom.el
+
+# URL cache
+url/
+
+# Other generated files
+.cache/
+eshell/
+request/
+semanticdb/
+srecode-map.el
+tutorial/
+
